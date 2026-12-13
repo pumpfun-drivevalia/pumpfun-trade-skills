@@ -19,7 +19,7 @@ loads skills from; nothing here is code, so there is nothing to build.
 Copy the skill folder into your agent's skills directory:
 
 ```bash
-git clone https://github.com/ahsanzahid3/pumpfun-trade-skills
+git clone https://github.com/pumpfun-drivevalia/pumpfun-trade-skills
 cp -r pumpfun-trade-skills/skills/pumpfun-trade   ~/.claude/skills/
 cp -r pumpfun-trade-skills/skills/pumpfun-market-data ~/.claude/skills/
 ```
