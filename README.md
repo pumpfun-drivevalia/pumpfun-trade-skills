@@ -59,9 +59,14 @@ not hand-roll HTTP when one of these is available.
 
 Side-by-side snippets for each: [`skills/pumpfun-trade/references/clients.md`](skills/pumpfun-trade/references/clients.md).
 
-There is also an MCP server — `pumpfun-trade-mcp` — which exposes the same
-operations as tools, with two-layer spend limits: base ceilings that a call may
-raise, and absolute ceilings only the operator can set.
+There is also an MCP server — [`pumpfun-trade-mcp`](https://github.com/pumpfun-drivevalia/pumpfun-trade-mcp) — which exposes the same
+operations as MCP tools, with two-layer spend limits: base ceilings that a call may
+raise, and absolute ceilings only the operator can set. It is distributed from
+GitHub, not from a package registry:
+
+```bash
+pip install git+https://github.com/pumpfun-drivevalia/pumpfun-trade-mcp
+```
 
 ## Common traps
 
